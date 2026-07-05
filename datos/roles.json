@@ -1,0 +1,131 @@
+[
+    {
+        "id": "admin",
+        "nombre": "Administrador del Sistema",
+        "descripcion": "Acceso total al sistema. Gestiona configuración, backups, roles y auditoría.",
+        "permisos": ["todos"],
+        "activo": true,
+        "color": "#c0392b",
+        "icono": "👑"
+    },
+    {
+        "id": "director",
+        "nombre": "Director DISSEB",
+        "descripcion": "Director de la Dirección del Sistema de Servicios Bibliotecarios ULEAM. Supervisión general, reportes institucionales, auditoría y toma de decisiones estratégicas.",
+        "permisos": [
+            "ver_libros",
+            "ver_usuarios",
+            "ver_prestamos",
+            "ver_multas", "condonar_multa",
+            "ver_reportes", "exportar_reportes",
+            "ver_estadisticas",
+            "ver_auditoria",
+            "ver_configuracion",
+            "gestionar_roles"
+        ],
+        "activo": true,
+        "color": "#1a5276",
+        "icono": "🏛️"
+    },
+    {
+        "id": "bibliotecario",
+        "nombre": "Bibliotecólogo / Documentalista",
+        "descripcion": "Técnico especializado en bibliotecología y documentación. Gestiona catálogo, préstamos, devoluciones, catalogación y atención a usuarios.",
+        "permisos": [
+            "ver_libros", "agregar_libro", "editar_libro",
+            "gestionar_catalogacion",
+            "ver_usuarios", "agregar_usuario", "editar_usuario",
+            "ver_prestamos", "crear_prestamo", "devolver_prestamo", "renovar_prestamo",
+            "ver_multas", "registrar_pago",
+            "ver_reportes", "exportar_reportes",
+            "ver_estadisticas",
+            "gestionar_reservas"
+        ],
+        "activo": true,
+        "color": "#1e8bc3",
+        "icono": "📚"
+    },
+    {
+        "id": "tecnico_biblioteca",
+        "nombre": "Técnico de Biblioteca",
+        "descripcion": "Personal técnico de apoyo. Registra devoluciones, procesa pagos de multas, atiende consultas y apoya en circulación. No puede modificar el catálogo.",
+        "permisos": [
+            "ver_libros",
+            "ver_usuarios",
+            "ver_prestamos", "devolver_prestamo", "renovar_prestamo",
+            "ver_multas", "registrar_pago",
+            "ver_estadisticas"
+        ],
+        "activo": true,
+        "color": "#2980b9",
+        "icono": "🔧"
+    },
+    {
+        "id": "oficinista",
+        "nombre": "Oficinista / Secretaria",
+        "descripcion": "Personal administrativo de la DISSEB. Gestiona registros de usuarios, apoya en trámites administrativos y reportes básicos. Sin acceso a módulos técnicos.",
+        "permisos": [
+            "ver_libros",
+            "ver_usuarios", "agregar_usuario", "editar_usuario",
+            "ver_prestamos",
+            "ver_multas",
+            "ver_reportes"
+        ],
+        "activo": true,
+        "color": "#7f8c8d",
+        "icono": "🗂️"
+    },
+    {
+        "id": "docente",
+        "nombre": "Docente ULEAM",
+        "descripcion": "Profesor universitario de la ULEAM. Límite extendido de préstamos (8 libros), mayor plazo de devolución (30 días), puede renovar hasta 3 veces y hacer reservas.",
+        "permisos": [
+            "ver_libros",
+            "ver_mis_prestamos", "solicitar_prestamo", "renovar_prestamo",
+            "ver_mis_multas",
+            "gestionar_reservas"
+        ],
+        "activo": true,
+        "color": "#8e44ad",
+        "icono": "🎓"
+    },
+    {
+        "id": "estudiante",
+        "nombre": "Estudiante ULEAM",
+        "descripcion": "Estudiante matriculado en la ULEAM. Puede buscar libros, solicitar préstamos (hasta 3 libros, 14 días), ver sus préstamos y multas personales.",
+        "permisos": [
+            "ver_libros",
+            "ver_mis_prestamos", "solicitar_prestamo",
+            "ver_mis_multas"
+        ],
+        "activo": true,
+        "color": "#27ae60",
+        "icono": "🎒"
+    },
+    {
+        "id": "investigador",
+        "nombre": "Investigador / Posgrado",
+        "descripcion": "Docente investigador o estudiante de posgrado. Acceso extendido: préstamos en sala de investigación, acceso a recursos digitales y reserva de material especializado.",
+        "permisos": [
+            "ver_libros",
+            "ver_mis_prestamos", "solicitar_prestamo", "renovar_prestamo",
+            "ver_mis_multas",
+            "gestionar_reservas",
+            "ver_estadisticas"
+        ],
+        "activo": true,
+        "color": "#d35400",
+        "icono": "🔬"
+    },
+    {
+        "id": "auxiliar_servicios",
+        "nombre": "Auxiliar de Servicios",
+        "descripcion": "Personal de apoyo general (limpieza, mensajería, etc.). Acceso mínimo: solo puede consultar el catálogo de libros disponibles.",
+        "permisos": [
+            "ver_libros"
+        ],
+        "activo": true,
+        "color": "#95a5a6",
+        "icono": "🤝"
+    }
+]

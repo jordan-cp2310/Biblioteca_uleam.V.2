@@ -1,0 +1,22 @@
+# ============================================================
+# Sistema de Gestión de Biblioteca - Dependencias
+# ============================================================
+# Instalación: pip install -r requirements.txt
+# ============================================================
+
+# ── Requeridas ───────────────────────────────────────────────
+# tkinter viene incluido con Python estándar (>= 3.8)
+# En Ubuntu/Debian: sudo apt-get install python3-tk
+
+# ── UI Moderna (ttkbootstrap + Bootstrap themes) ─────────────
+ttkbootstrap>=1.10.0
+
+# ── Generación de reportes PDF ───────────────────────────────
+reportlab>=4.0.0
+
+# ── Para desarrollo y testing ────────────────────────────────
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+
+# ── Versión mínima de Python ─────────────────────────────────
+# Python >= 3.8

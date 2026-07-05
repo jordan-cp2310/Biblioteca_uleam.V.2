@@ -1,0 +1,11 @@
+{
+    "bg_principal": "#1a1a2e",
+    "bg_secundario": "#16213e",
+    "bg_sidebar": "#0f3460",
+    "bg_card": "#16213e",
+    "fg_principal": "#e0e0e0",
+    "acento": "#e94560",
+    "success": "#4caf50",
+    "warning": "#ff9800",
+    "danger": "#f44336"
+}

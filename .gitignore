@@ -1,0 +1,58 @@
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Entornos virtuales ───────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+
+# ── Datos sensibles (NO subir al repo) ──────────────────────
+datos/usuarios.json
+datos/logs.json
+datos/configuracion.json
+
+# ── Backups (archivos grandes) ───────────────────────────────
+backups/*.zip
+
+# ── Reportes generados ───────────────────────────────────────
+reportes/*.pdf
+reportes/*.txt
+reportes/*.csv
+
+# ── Assets binarios grandes ──────────────────────────────────
+assets/sonidos/*.wav
+assets/sonidos/*.mp3
+assets/iconos/*.png
+assets/logo.png
+assets/banner.png
+
+# ── IDEs y editores ──────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Variables de entorno ─────────────────────────────────────
+.env
+.env.local
+*.env
+
+# ── Logs del sistema ─────────────────────────────────────────
+*.log
+
+# ── Pytest ───────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
